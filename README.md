@@ -1,5 +1,8 @@
 # Claim-n-Pump
 
+This script is specifically for https://rugplay.com/coin/PREST5
+Remember to edit some lines for other coins
+
 ## **Features:**
 
 1. **Claims daily reward** using browser automation
