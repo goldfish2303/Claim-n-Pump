@@ -3,6 +3,10 @@
 This script is specifically for https://rugplay.com/coin/PREST5
 Remember to edit some lines for other coins
 
+Parts of this script is based on repos: https://github.com/inyourface34456/rug_auto_daily and 
+https://github.com/inyourface34456/rugplay_auto_hold
+
+
 ## **Features:**
 
 1. **Claims daily reward** using browser automation
